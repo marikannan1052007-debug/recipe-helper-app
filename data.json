@@ -1,0 +1,63 @@
+{
+  "indian": {
+    "title": "Indian Cuisine",
+    "recipes": [
+      {
+        "name": "Butter Chicken",
+        "description": "A creamy tomato-based curry with tender chicken.",
+        "ingredients": ["Chicken", "Tomatoes", "Butter", "Cream", "Spices"],
+        "steps": [
+          "Marinate chicken",
+          "Cook tomatoes and spices",
+          "Add chicken",
+          "Add butter and cream",
+          "Simmer and serve"
+        ]
+      },
+      {
+        "name": "Biryani",
+        "description": "A fragrant rice dish cooked with spices.",
+        "ingredients": ["Rice", "Meat", "Spices", "Mint"],
+        "steps": [
+          "Marinate meat",
+          "Layer rice and meat",
+          "Cook on low heat"
+        ]
+      }
+    ]
+  },
+
+  "chinese": {
+    "title": "Chinese Cuisine",
+    "recipes": [
+      {
+        "name": "Kung Pao Chicken",
+        "description": "Spicy stir-fried chicken with peanuts.",
+        "ingredients": ["Chicken", "Peanuts", "Chili", "Soy Sauce"],
+        "steps": [
+          "Marinate chicken",
+          "Stir-fry chicken",
+          "Add vegetables and peanuts",
+          "Serve hot"
+        ]
+      }
+    ]
+  },
+
+  "italian": {
+    "title": "Italian Cuisine",
+    "recipes": [
+      {
+        "name": "Pizza Margherita",
+        "description": "Classic pizza with mozzarella and basil.",
+        "ingredients": ["Dough", "Tomato Sauce", "Mozzarella", "Basil"],
+        "steps": [
+          "Prepare dough",
+          "Add sauce and cheese",
+          "Bake",
+          "Add basil"
+        ]
+      }
+    ]
+  }
+}
